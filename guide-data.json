@@ -1,841 +1,2049 @@
 {
   "steps": [
     {
-      "title": "Welcome to DroneAid Assembly",
-      "content": [
+      "num": 1,
+      "chapter": 10,
+      "section": "Getting Started",
+      "title": "Quick guide to use this online guide",
+      "blocks": [
         {
-          "image": "droneaid.png"
-        },
-        {
-          "text": "Welcome to the DroneAid Assembly Guide! This interactive guide will walk you through the complete assembly process of your drone step by step. "
-        },
-        {
-          "image": "welcome.webp"
+          "type": "actions",
+          "items": [
+            {
+              "text": "Tap Next step at the bottom, or swipe left to go to the next step."
+            },
+            {
+              "text": "Tap Back or swipe right to see a previous step."
+            },
+            {
+              "text": "Tap the menu icon (☰) in the top-right corner to go to any section."
+            },
+            {
+              "text": "Do every Check item before you go to the next step."
+            }
+          ]
         }
-      ]
+      ],
+      "photo": "Photo for Quick guide to use this online guide",
+      "file": "Step-01.jpg"
     },
     {
-      "title": "Prep: Unpack Frame and Clean Parts",
-      "content": [
+      "num": 2,
+      "chapter": 20,
+      "section": "Getting Started",
+      "title": "Welcome to the FPV Drone Building Workshop",
+      "blocks": [
         {
-          "text": "Unpack the frame bag and group the screws on the blue mat"
-        },
-        {
-          "text": "Wipe all parts clean of dirt with napkins (so that you don’t dirty your hands while assembling)"
-        },
-        {
-          "image": "image1.jpeg"
+          "type": "text",
+          "text": "Welcome to the online DroneAid Assembly Guide! This guide shows how to assemble your drone step by step. Please ask an instructor for help if needed."
         }
-      ]
+      ],
+      "photo": "DroneAid Collective Workshop group photo",
+      "file": "Step_02_2.jpg",
+      "topPhotos": [
+        {
+          "desc": "DroneAid Collective logo banner",
+          "file": "Step_02_1.jpg",
+          "photoSize": {
+            "width": 1500,
+            "height": 500,
+            "aspectRatio": "3 / 1"
+          }
+        }
+      ],
+      "photoSize": {
+        "width": 1500,
+        "height": 750,
+        "aspectRatio": "2 / 1"
+      }
     },
     {
-      "title": "Prep: Sort and Organize All Bolts",
-      "content": [
+      "num": 3,
+      "chapter": 30,
+      "section": "Frame",
+      "title": "Frame - Components",
+      "blocks": [
         {
-          "text": "Before starting, sort all bolts by size and put it into the sorter (plastic box)"
-        },
-        {
-          "unordered_list": [
-            "28mm Long",
-            "18mm Medium",
-            "16mm Shorts",
-            "10mm",
-            "8mm",
-            "m2 8mm thin bolts",
-            "m2 6mm thin bolts",
-            "m2 4mm thin bolts"
+          "type": "parts",
+          "intro": "From the kit box, open the large transparent bag with the label “Item type: Frame” and identify these parts:",
+          "items": [
+            "Lock plate",
+            "Motor arms",
+            "Bottom plate",
+            "Top plate",
+            "Battery pad",
+            "Battery straps",
+            "Hardware bag with spacers",
+            "Camera mount (2 halves)",
+            "Hardware bag with nuts",
+            "Hardware bags with long screws",
+            "Hardware bags with short screws",
+            "Antenna mount (2 parts)"
           ]
         },
         {
-          "image": "image2.webp"
+          "type": "callout",
+          "kind": "note",
+          "title": "Note",
+          "text": "When relevant in the photos, an arrow points in the direction of the front of the drone."
+        },
+        {
+          "type": "callout",
+          "kind": "check",
+          "title": "Check",
+          "text": "Look at the bottom plate below and remember which end is the front of the frame."
         }
-      ]
+      ],
+      "photo": "Photo for Frame - Components",
+      "file": "DSC_0100_F.jpg"
     },
     {
-      "title": "Frame Assembly: Identify Parts and Bolt Sizes",
-      "content": [
+      "num": 4,
+      "chapter": 40,
+      "section": "Frame",
+      "title": "Frame - Preparation",
+      "blocks": [
         {
-          "text": "Prepare to join shield [1] to arms [2] and to bottom frame [3]."
-        },
-        {
-          "image": "image1.jpeg"
-        },
-        {
-          "unordered_list": ["Long 28mm", "Medium 18mm", "Shorts 16mm"]
+          "type": "actions",
+          "items": [
+            {
+              "text": "Discard the antenna mount. You will use a different antenna mount from the kit box in a later step.",
+              "bullets": []
+            },
+            {
+              "text": "Keep on the blue mat:",
+              "bullets": [
+                "Lock plate",
+                "Motor arms",
+                "Bottom plate",
+                "Spacers"
+              ]
+            },
+            {
+              "text": "Put the remaining parts and hardware bag with nuts in the kit box.",
+              "bullets": []
+            },
+            {
+              "text": "Put these screws into the compartments on the blue mat:",
+              "bullets": [
+                "4x 28 mm",
+                "4x 18 mm",
+                "6x 16 mm",
+                "4x 8 mm"
+              ]
+            },
+            {
+              "text": "Put these screws in a closed blue mat compartment or plastic bag for later use:",
+              "bullets": [
+                "12x 8 mm",
+                "4x thin 6 mm screw",
+                "1x thin 4 mm screw"
+              ]
+            },
+            {
+              "text": "Put the assembly jig on the blue mat.",
+              "bullets": []
+            }
+          ]
         }
-      ]
+      ],
+      "photo": "Photo for Frame - Preparation",
+      "file": "DSC_0962_F.jpg"
     },
     {
-      "title": "Frame Assembly: Insert Bolts into Bottom Plate",
-      "content": [
+      "num": 5,
+      "chapter": 50,
+      "section": "Frame",
+      "title": "Frame – Identify press nut orientation.",
+      "blocks": [
         {
-          "text": "Inset a medium 18mm bolt and a short 16mm bolt into the bottom plate."
+          "type": "text",
+          "text": "Metal nuts are pressed into the holes in the bottom plate. One side of a press nut has a wide metal ring. The wide side looks like one of the examples below."
         },
         {
-          "image": "image3.webp"
+          "type": "actions",
+          "items": [
+            {
+              "text": "Find the wide side of the press nut on your bottom plate."
+            }
+          ]
         }
-      ]
+      ],
+      "photo": "Photo for Frame – Identify press nut orientation.",
+      "file": "Press_Nuts.jpg"
     },
     {
-      "title": "Frame Assembly: Mount First Arm",
-      "content": [
+      "num": 6,
+      "chapter": 60,
+      "section": "Frame",
+      "title": "Frame - Put bottom plate in assembly jig",
+      "blocks": [
         {
-          "text": "Place the arm onto the bolts."
-        },
-        {
-          "image": "image4.webp"
+          "type": "actions",
+          "items": [
+            {
+              "text": "Look at both sides of the bottom plate."
+            },
+            {
+              "text": "Put the bottom plate in the assembly jig with the wide side of the press nut down."
+            }
+          ]
         }
-      ]
+      ],
+      "photo": "Photo for Frame - Put bottom plate in assembly jig",
+      "file": "DSC_0158_F.jpg"
     },
     {
-      "title": "Frame Assembly: Add Middle Plate",
-      "content": [
+      "num": 7,
+      "chapter": 70,
+      "section": "Frame",
+      "title": "Frame - Put 4 motor arms in assembly jig",
+      "blocks": [
         {
-          "text": "Place the middle plate onto the top and screw the short 16mm bolt into it"
-        },
-        {
-          "image": "image5.webp"
+          "type": "text",
+          "text": "Put the 4 motor arms in the assembly jig."
         }
-      ]
+      ],
+      "photo": "Photo for Frame - Put 4 motor arms in assembly jig",
+      "file": "DSC_0276.jpg"
     },
     {
-      "title": "Frame Assembly: Install Spacers on Arms",
-      "content": [
+      "num": 8,
+      "chapter": 80,
+      "section": "Frame",
+      "title": "Frame - Install lock plate and screws",
+      "blocks": [
         {
-          "text": "Screw spacer onto medium 18mm bolt"
-        },
-        {
-          "image": "image6.webp"
+          "type": "actions",
+          "items": [
+            {
+              "text": "Put the lock plate on the frame."
+            },
+            {
+              "text": "Install the 6 screws (16 mm) 2 or 3 turns. Leave them loose so the parts can align for the next screws."
+            }
+          ]
         }
-      ]
+      ],
+      "photo": "Photo for Frame - Install lock plate and screws",
+      "file": "DSC_0181_F.jpg"
     },
     {
-      "title": "Frame Assembly: Repeat Steps for Remaining Arms",
-      "content": [
+      "num": 9,
+      "chapter": 90,
+      "section": "Frame",
+      "title": "Frame - Install 4 center spacers",
+      "blocks": [
         {
-          "text": "Repeat 2-4 step for all other arm"
-        },
-        {
-          "image": "image7.webp"
+          "type": "actions",
+          "items": [
+            {
+              "text": "Lift the frame out of the assembly jig."
+            },
+            {
+              "text": "Install the 4 screws (18 mm) and 4 spacers by hand as shown."
+            },
+            {
+              "text": "Hold each spacer with pliers, and tighten its screw."
+            },
+            {
+              "text": "Tighten the 6 remaining screws."
+            }
+          ]
         }
-      ]
+      ],
+      "photo": "Photo for Frame - Install 4 center spacers",
+      "file": "DSC_0345_F.jpg"
     },
     {
-      "title": "Frame Check: Verify Bolt Lengths",
-      "content": [
+      "num": 10,
+      "chapter": 100,
+      "section": "Frame",
+      "title": "Frame - Install 4 outer spacers",
+      "blocks": [
         {
-          "text": "⚠️ Check that any of the short bolts don't stick out from the plate."
-        },
-        {
-          "image": "image8.webp"
+          "type": "actions",
+          "items": [
+            {
+              "text": "Install the 4 screws (8 mm) and spacers by hand as shown."
+            },
+            {
+              "text": "Hold each spacer with pliers and tighten its screw."
+            }
+          ]
         }
-      ]
+      ],
+      "photo": "Photo for Frame - Install 4 outer spacers",
+      "file": "DSC_0349_F.jpg"
     },
     {
-      "title": "Frame Assembly: Tie Arms Together",
-      "content": [
+      "num": 11,
+      "chapter": 110,
+      "section": "Frame",
+      "title": "Frame - Install 4 stack screws",
+      "blocks": [
         {
-          "text": "Screw 2 short 16mm boltsbetwean arms"
-        },
-        {
-          "image": "image9.webp"
+          "type": "text",
+          "text": "Insert the 4 stack screws (28 mm) from the bottom and tighten them against the bottom plate."
         }
-      ]
+      ],
+      "photo": "Photo for Frame - Install 4 stack screws",
+      "file": "DSC_0384_F.jpg"
     },
     {
-      "title": "Frame Assembly: Install Center 28mm Bolts",
-      "content": [
+      "num": 12,
+      "chapter": 120,
+      "section": "Motors",
+      "title": "Motors – Introduction",
+      "blocks": [
         {
-          "text": "Screw 4 long 28mm bolts in the middle part"
-        },
-        {
-          "image": "image10.webp"
+          "type": "text",
+          "text": "Each motor arm has a motor. A cable guard holds the motor cables to the arm."
         }
-      ]
+      ],
+      "photo": "Photo for Motors – Introduction",
+      "file": "step_12.jpg"
     },
     {
-      "title": "Frame Assembly: Corner Spacers on Middle Plate",
-      "content": [
+      "num": 13,
+      "chapter": 130,
+      "section": "Motors",
+      "title": "Motors - Components",
+      "blocks": [
         {
-          "text": "Screw the spacers to the corners of the middle plate using 8mm bolts"
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Keep motors away from small metal parts, for example screws and wire clippings. Loose metal parts can stick to the magnets and damage the motor."
         },
         {
-          "image": "image11.webp"
+          "type": "actions",
+          "items": [
+            {
+              "text": "Always keep unused screws in a closed blue mat compartment or plastic bags."
+            },
+            {
+              "text": "Keep the mat clean of loose metal parts."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Do all steps 13 through 21 for each of the 4 motors, one motor at a time."
+        },
+        {
+          "type": "parts",
+          "intro": "For the first motor, get and identify these parts from the kit box:",
+          "items": [
+            "1x Motor",
+            "1x Hardware bag with screws, nut, and washer"
+          ]
         }
-      ]
+      ],
+      "photo": "Photo for Motors - Components",
+      "file": "DSC_0422_F.jpg"
     },
     {
-      "title": "Frame Assembly: Install Front Camera Mount",
-      "content": [
+      "num": 14,
+      "chapter": 140,
+      "section": "Motors",
+      "title": "Motors - Preparation",
+      "blocks": [
         {
-          "text": "Add 3d printed part for the camera in front"
-        },
-        {
-          "image": "image12.webp"
+          "type": "actions",
+          "items": [
+            {
+              "text": "Keep on the blue mat:",
+              "bullets": [
+                "Motor",
+                "Motor nut",
+                "4x 10 mm screws"
+              ]
+            },
+            {
+              "text": "Put the remaining parts in the plastic bag and put the bag in the kit box.",
+              "bullets": []
+            },
+            {
+              "text": "Also get these items:",
+              "bullets": [
+                "Motor jig",
+                "Bottle of Loctite",
+                "Cotton swab",
+                "Paper towel"
+              ]
+            }
+          ]
         }
-      ]
+      ],
+      "photo": "Photo for Motors - Preparation",
+      "file": "DSC_0440_F.jpg"
     },
     {
-      "title": "Frame Assembly: Install Rear Antenna Mount",
-      "content": [
+      "num": 15,
+      "chapter": 150,
+      "section": "Motors",
+      "title": "Motors - Screw length check",
+      "blocks": [
         {
-          "text": "Add 3d printed part for antennas on the back"
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Do not use screws longer than 10 mm, longer screws touch and damage the motor cables."
         },
         {
-          "image": "image13.webp"
+          "type": "actions",
+          "items": [
+            {
+              "text": "Put a 10 mm screw through a hole in the motor arm."
+            },
+            {
+              "text": "Hold the motor against the motor arm."
+            },
+            {
+              "text": "Look at the tip of the screw."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "check",
+          "title": "Check",
+          "text": "Make sure that the screw tip is at the top of the motor base and does not extend above the motor base."
         }
-      ]
+      ],
+      "photo": "Photo for Motors - Screw length check",
+      "file": "DSC_0391_F.jpg"
     },
     {
-      "title": "Motor Installation: Overview and Safety",
-      "content": [
+      "num": 16,
+      "chapter": 160,
+      "section": "Motors",
+      "title": "Motors - Alignment",
+      "blocks": [
         {
-          "text": "Now its time to install the motors. We have 4 motors in the package."
-        },
-        {
-          "warning": true,
-          "text": "‼️ Attention! keep motors as far as possible away from small metal particles (screws, pieces of wires, etc ) as they can damage the motor."
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Do not install a screw when the motor is at an angle. The motor cables keep the motor base away from the motor arm, and an angled screw can damage the threads."
         }
-      ]
+      ],
+      "photo": "Photo for Motors - Alignment",
+      "file": "DSC_0308_F.jpg"
     },
     {
-      "title": "Motor Installation: Prepare Motors and Hardware",
-      "content": [
+      "num": 17,
+      "chapter": 170,
+      "section": "Motors",
+      "title": "Motors – Put motor in motor jig",
+      "blocks": [
         {
-          "text": "Open the package with 4 screws and a one big nut for the motor. Screw the nut onto the motor by hand to not lose it."
-        },
-        {
-          "image": "image14.webp"
+          "type": "text",
+          "text": "Put the motor in the motor jig."
         }
-      ]
+      ],
+      "photo": "",
+      "file": "DSC_0978_F.jpg"
     },
     {
-      "title": "Motor Installation: Check Correct Screw Length",
-      "content": [
+      "num": 18,
+      "chapter": 180,
+      "section": "Motors",
+      "title": "Motors - Apply Loctite",
+      "blocks": [
         {
-          "text": "Before installing the motors, we need to make sure that the screws are the right length. For a 10” drone, it's a 10mm screw."
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Apply less than 1 drop of Loctite to each hole. Too much Loctite can enter the motor or get on other parts."
         },
         {
-          "warning": true,
-          "text": "‼️ We need to make sure that they do not touch the motor windings, and at the same time hold the motors firmly"
-        },
-        {
-          "image": "image15.webp"
+          "type": "actions",
+          "items": [
+            {
+              "text": "Hold the Loctite bottle above a screw hole and let Loctite flow to the tip. If necessary, push the sides of the bottle lightly."
+            },
+            {
+              "text": "Touch the tip to the screw hole to put Loctite inside."
+            },
+            {
+              "text": "Do steps 2 and 3 again for the other 3 holes."
+            }
+          ]
         }
-      ]
+      ],
+      "photo": "",
+      "file": "Loctite.jpg"
     },
     {
-      "title": "Motor Installation: Apply Thread Lock",
-      "content": [
+      "num": 19,
+      "chapter": 190,
+      "section": "Motors",
+      "title": "Motors - Install motor",
+      "blocks": [
         {
-          "text": "After we have found the screws, we need to apply one drop of thread lock (loctite) to bolt and screw them."
+          "type": "actions",
+          "items": [
+            {
+              "text": "Push the motor arm down on the motor to align the motor base with the arm."
+            },
+            {
+              "text": "Install 1 screw (10 mm) on the side where the wires exit, and keep it one turn loose."
+            },
+            {
+              "text": "Install the other 3 screws and keep them 1 turn loose."
+            },
+            {
+              "text": "Push the arm down on the motor and turn each screw until its head just touches the arm."
+            }
+          ]
         },
         {
-          "text": "Repeat it for all bolts."
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Turn each screw only 1/4 turn. Wet Loctite acts as a lubricant, and too much force can damage the motor threads."
         },
         {
-          "image": "image16.webp"
+          "type": "actions",
+          "items": [
+            {
+              "text": "Tighten each screw 1/4 turn."
+            }
+          ],
+          "startNum": 5
         }
-      ]
+      ],
+      "photo": "Photo for Motors - Install motor",
+      "file": "DSC_0414_F.jpg"
     },
     {
-      "title": "Motor Installation: Final Tightening",
-      "content": [
+      "num": 20,
+      "chapter": 200,
+      "section": "Motors",
+      "title": "Motors - Install motor nut",
+      "blocks": [
         {
-          "text": "Tighten all screws until thread lock will fix screws"
-        },
-        {
-          "image": "image17.webp"
-        },
-        {
-          "image": "image18.webp"
+          "type": "text",
+          "text": "Turn the motor nut onto the motor shaft by hand until it stops."
         }
-      ]
+      ],
+      "photo": "Photo for Motors - Install motor nut",
+      "file": "DSC_0958_F.jpg"
     },
     {
-      "title": "FC & ESC: Components Overview",
-      "content": [
+      "num": 21,
+      "chapter": 210,
+      "section": "Motors",
+      "title": "Motors – Clean motor",
+      "blocks": [
         {
-          "text": "Components:"
-        },
+          "type": "actions",
+          "items": [
+            {
+              "text": "Use a cotton swab to remove unwanted Loctite from the screw holes and motor base."
+            },
+            {
+              "text": "Repeat steps 13 thru 21 until 4 motors are installed."
+            },
+            {
+              "text": "When the 4 motors are installed, ask an instructor to check the build so far."
+            }
+          ]
+        }
+      ],
+      "photo": "Photo for Motors – Clean motor",
+      "file": "DSC_0467_F.jpg"
+    },
+    {
+      "num": 22,
+      "chapter": 220,
+      "section": "General",
+      "title": "General - Board Handling",
+      "blocks": [
         {
-          "ordered_list": [
-            "Silicone grommets",
-            "Nylon nut M3 (use for VTX)",
-            "Stack screws (not used)",
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Hold all circuit boards by the edges only. Do not touch the components or flat surfaces. Static electricity or skin oil can damage a circuit board."
+        }
+      ],
+      "photo": "Photo for General - Board Handling",
+      "file": "DSC_0651_F.jpg"
+    },
+    {
+      "num": 23,
+      "chapter": 230,
+      "section": "FC & ESC",
+      "title": "FC & ESC - Components",
+      "blocks": [
+        {
+          "type": "parts",
+          "singleCol": true,
+          "intro": "From the kit box, get the large black bag with the label “PILOTX Item type: stack”. Open the bag and identify these parts:",
+          "items": [
+            "Electronic Speed Controller (ESC)",
             "Flight Controller (FC)",
-            "Electronic speed controller (ESC)",
-            "WiresAssembling"
+            "Hardware bag",
+            "Cable bag"
+          ]
+        }
+      ],
+      "photo": "Photo for FC & ESC - Components",
+      "file": "DSC_0483_F.jpg"
+    },
+    {
+      "num": 24,
+      "chapter": 240,
+      "section": "FC & ESC",
+      "title": "FC & ESC - Preparation",
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Keep on the blue mat:",
+              "bullets": [
+                "Electronic Speed Controller (ESC)",
+                "Flight Controller (FC), keep the FC in its bag"
+              ]
+            },
+            {
+              "text": "From the hardware bag:",
+              "bullets": [
+                "8-wire cable",
+                "12x grommet, keep on the blue mat",
+                "8x plastic nut, put in a closed blue mat compartment or plastic bag for later use.",
+                "4x 30mm screw, discard"
+              ]
+            },
+            {
+              "text": "From the cable bag:",
+              "bullets": [
+                "3-wire cable, keep on the blue mat",
+                "Put the remaining cables in the plastic bag. Put the bag in the kit box"
+              ]
+            }
+          ]
+        }
+      ],
+      "photo": "Photo for FC & ESC - Preparation",
+      "file": "DSC_0565_F_No_Nuts.jpg"
+    },
+    {
+      "num": 25,
+      "chapter": 250,
+      "section": "FC & ESC",
+      "title": "FC & ESC - Install grommets on ESC",
+      "blocks": [
+        {
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Do not use metal tools to insert the grommets. Metal tools may damage the board."
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Align the first grommet as shown."
+            },
+            {
+              "text": "Fold the end of the grommet."
+            },
+            {
+              "text": "Push the folded end into an ESC mounting hole."
+            },
+            {
+              "text": "Push and turn the grommet until the groove fits fully in the hole."
+            },
+            {
+              "text": "Do steps 1 through 4 again for the other 3 grommets."
+            }
+          ]
+        }
+      ],
+      "photo": "Photo for FC & ESC - Install grommets on ESC",
+      "file": "DSC_0529_F.jpg"
+    },
+    {
+      "num": 26,
+      "chapter": 260,
+      "section": "FC & ESC",
+      "title": "FC & ESC - Connect 8-wire cable to the ESC",
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Hold the plug of the 8-wire cable with the small holes up."
+            },
+            {
+              "text": "Align the plug with the ESC as shown."
+            }
           ]
         },
         {
-          "image": "image19.webp"
-        }
-      ]
-    },
-    {
-      "title": "FC & ESC: Add Grommets to Stack Bolts",
-      "content": [
-        {
-          "text": "Place 4 silicone grommets on 4 bolts for stack"
+          "type": "callout",
+          "kind": "note",
+          "title": "Note",
+          "text": "When the plug is fully installed, part of the plug stays outside the port, as shown."
         },
         {
-          "image": "image20.webp"
-        }
-      ]
-    },
-    {
-      "title": "FC & ESC: Install Grommets on ESC",
-      "content": [
-        {
-          "text": "Insert silicone grommets into the holes on ESC"
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Do not push with too much force. Too much force can break the ESC port."
         },
         {
-          "ordered_list": [
-            "Squeeze silicone grommets from both sides",
-            "Insert one side into the hole",
-            "Adjust so that the silicone grommets is completely in place"
+          "type": "actions",
+          "items": [
+            {
+              "text": "Push the plug straight into the ESC port to the position shown."
+            }
+          ],
+          "startNum": 3
+        }
+      ],
+      "photo": "Photo for FC & ESC - Connect 8-wire cable to the ESC",
+      "file": "ESC_Flatcable.jpg"
+    },
+    {
+      "num": 27,
+      "chapter": 270,
+      "section": "FC & ESC",
+      "title": "FC & ESC - Orient and mount the ESC on frame",
+      "blocks": [
+        {
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Do not scratch the ESC board on the stack screws. Scratches can damage the board."
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Put the ESC onto the stack screws with the 2-wire battery cable towards the rear."
+            },
+            {
+              "text": "Put the motor cables on the inside of the spacers as shown."
+            }
+          ]
+        }
+      ],
+      "photo": "Photo for FC & ESC - Orient and mount the ESC on frame",
+      "file": "DSC_0652_F.jpg"
+    },
+    {
+      "num": 28,
+      "chapter": 280,
+      "section": "FC & ESC",
+      "title": "FC & ESC - Connect motor cables",
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Put one grommet onto each stack screw."
+            },
+            {
+              "text": "Put the first motor cable around the nearest spacer as shown."
+            },
+            {
+              "text": "Align the ridge of one plug with the groove in the other plug."
+            },
+            {
+              "text": "Push the plugs together until they are fully engaged."
+            },
+            {
+              "text": "Do steps 3 through 4 again for the other 3 motor cables."
+            }
+          ]
+        }
+      ],
+      "photo": "Photo for FC & ESC - Connect motor cables",
+      "file": "DSC_0679_F.jpg"
+    },
+    {
+      "num": 29,
+      "chapter": 290,
+      "section": "FC & ESC",
+      "title": "FC & ESC - Install grommets on FC",
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Align the first grommet as shown and fold its end."
+            },
+            {
+              "text": "Push the folded end into a mounting hole in the FC from the side."
+            },
+            {
+              "text": "Push the remaining part of the grommet through the hole until the groove fits fully in the groove."
+            },
+            {
+              "text": "Do steps 1 through 3 again for the other 3 grommets"
+            }
+          ]
+        }
+      ],
+      "photo": "Photo for FC & ESC - Install grommets on FC",
+      "file": "DSC_0661_F.jpg"
+    },
+    {
+      "num": 30,
+      "chapter": 300,
+      "section": "FC & ESC",
+      "title": "FC & ESC - Connect 8-wire cable to the FC",
+      "blocks": [
+        {
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Do not scratch the ESC board on the stack screws. Scratches can damage the board."
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Hold the plug of the 8-wire cable with the small holes up."
+            },
+            {
+              "text": "Align the plug with the FC as shown."
+            },
+            {
+              "text": "Make sure the arrow on the FC points to the front."
+            }
           ]
         },
         {
-          "image": "image21.webp"
+          "type": "callout",
+          "kind": "note",
+          "title": "Note",
+          "text": "When the plug is fully installed, part of the plug stays outside the port, as shown."
         },
         {
-          "image": "image22.webp"
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Do not push with too much force. Too much force can break the FC port."
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Push the plug straight into the FC port to the position shown."
+            },
+            {
+              "text": "Put the FC on the stack screws."
+            }
+          ],
+          "startNum": 4
         }
-      ]
+      ],
+      "photo": "Photo for FC & ESC - Connect 8-wire cable to the FC",
+      "file": "FC_Flatcable.jpg"
     },
     {
-      "title": "FC & ESC: Install Grommets on FC",
-      "content": [
-        {
-          "text": "Insert silicone grommets into the holes on FC"
-        },
-        {
-          "image": "image23.webp"
-        },
-        {
-          "image": "image24.webp"
-        }
-      ]
-    },
-    {
-      "title": "FC & ESC: Connect Cable to ESC",
-      "content": [
-        {
-          "text": "Connect cable to ESC before place in place"
-        },
-        {
-          "image": "image25.webp"
-        },
-        {
-          "image": "image26.webp"
-        }
-      ]
-    },
-    {
-      "title": "FC & ESC: Position ESC on Frame",
-      "content": [
-        {
-          "text": "Place the ESC with the power cables towards the antennas. And make sure motor cables are aligned as on the photo"
-        },
-        {
-          "image": "image27.webp"
-        }
-      ]
-    },
-    {
-      "title": "FC & ESC: Orient and Mount FC",
-      "content": [
-        {
-          "text": "On top of the ESC, place FC as in the photo. Arrow must look to the camera side"
-        },
-        {
-          "image": "image28.webp"
-        }
-      ]
-    },
-    {
-      "title": "FC & ESC: Plug Cable into FC",
-      "content": [
-        {
-          "text": "Connect cable to FC"
-        },
-        {
-          "image": "image29.webp"
-        }
-      ]
-    },
-    {
-      "title": "FC & ESC: Prepare Metal Stack Nuts",
-      "content": [
-        {
-          "text": "Take 4 metal nuts for the stack from the frame components"
-        },
-        {
-          "image": "image30.webp"
-        }
-      ]
-    },
-    {
-      "title": "FC & ESC: Tighten Stack with Isolation",
-      "content": [
-        {
-          "text": "Tighten the stack so that it stands straight, but leave enough flexibility for the silicone to compress and absorb vibrations. The bolts must touch the silicone inside the nuts"
-        },
-        {
-          "image": "image31.webp"
-        }
-      ]
-    },
-    {
-      "title": "FC & ESC: Check Bottom Bolts",
-      "content": [
-        {
-          "text": "Check that all the bolts on the bottom of the board are tightened"
-        },
-        {
-          "image": "image32.webp"
-        }
-      ]
-    },
-    {
-      "title": "FC & ESC: Connect Motor Cables",
-      "content": [
-        {
-          "text": "Connect the motors cables to the stack. Make sure to use the nearest motor outputs when connecting each motor"
-        },
-        {
-          "image": "image33.webp"
-        }
-      ]
-    },
-    {
-      "title": "FC & ESC: Secure Motor Wires to Frame",
-      "content": [
-        {
-          "text": "Attach double-sided tape from the motor wires to the frame closer to the motors"
-        },
-        {
-          "image": "image34.webp"
-        }
-      ]
-    },
-    {
-      "title": "VTX 3W: Components Overview",
-      "content": [
-        {
-          "text": "Components:"
-        },
-        {
-          "ordered_list": [
-            "3d printed rect spacer",
-            "4 х 8mm bolts from frame kit",
-            "Pigtail for antenna",
-            "VTX",
-            "Cable for connecting VTX to FC"
-          ]
-        },
-        {
-          "image": "image35.webp"
-        },
-        {
-          "image": "image36.webp"
-        }
-      ]
-    },
-    {
-      "title": "VTX 3W: Mount 3D-Printed Spacer",
-      "content": [
-        {
-          "text": "Install 3d printed spacer to frame by 4x8 mm bolts from frame kit"
-        },
-        {
-          "image": "image37.webp"
-        }
-      ]
-    },
-    {
-      "title": "VTX 3W: Connect Cable to FC",
-      "content": [
-        {
-          "text": "Connect the VTX cable to the FC"
-        },
-        {
-          "warning": true,
-          "text": "‼️ If you cannot do it easily, you can unscrew the FC, connect the cable, and then screw the FC back in place."
-        }
-      ]
-    },
-    {
-      "title": "VTX 3W: Attach Cable to VTX",
-      "content": [
-        {
-          "text": "Twist the VTX cable and connect it to the VTX."
-        },
-        {
-          "image": "image38.webp"
-        },
-        {
-          "image": "image39.webp"
-        }
-      ]
-    },
-    {
-      "title": "VTX 3W: Install Antenna Pigtail in Mount",
-      "content": [
-        {
-          "text": "Remove the nut from the pigtail and insert the pigtail from the underside in the 3d printed mount."
-        }
-      ]
-    },
-    {
-      "title": "VTX 3W: Secure Pigtail with Nut and Disk",
-      "content": [
-        {
-          "text": "Fix it in place using a disc and a nut from the top."
-        },
-        {
-          "image": "image40.webp"
-        }
-      ]
-    },
-    {
-      "title": "VTX 3W: Bolt VTX onto Spacer",
-      "content": [
-        {
-          "text": "Install VTX as on a photo and screw then by 4 bolts as on a photo"
-        },
-        {
-          "image": "image41.webp"
-        }
-      ]
-    },
-    {
-      "title": "VTX 3W: Connect Pigtail to VTX",
-      "content": [
-        {
-          "text": "Connect the pigtail to the VTX until you hear a click."
-        },
-        {
-          "image": "image42.webp"
-        }
-      ]
-    },
-    {
-      "title": "Motor Cable Soldering: Prepare Wires",
-      "content": [
-        {
-          "text": "Prepare the cables:"
-        },
-        {
-          "ordered_list": [
-            "Cut the wire to length so that it is enough for the connecting to FS",
-            "Wear cable protection like on the photo",
-            "Clean cable for 2-3mm like on photo",
-            "One by one apply flux on cable and",
-            "Add tin the solder to cable to cover them"
-          ]
-        },
-        {
-          "image": "image43.webp"
-        }
-      ]
-    },
-    {
-      "title": "Motor Cable Soldering: Prepare Pads",
-      "content": [
-        {
-          "text": "Prepare the solder pad:"
-        },
-        {
-          "ordered_list": [
-            "Apply flux to the solder pad",
-            "Tin the pad with solder",
-            "Repeat 1-2 for all 3 pads"
-          ]
-        },
-        {
-          "image": "image44.webp"
-        }
-      ]
-    },
-    {
-      "title": "Motor Cable Soldering: Solder Wires to Pads",
-      "content": [
-        {
-          "text": "Solder all thee cables to the pad"
-        },
-        {
-          "image": "image45.webp"
-        }
-      ]
-    },
-    {
-      "title": "Motor Cable Soldering: Add Protection",
-      "content": [
-        {
-          "text": "Cover by protection"
-        },
-        {
-          "image": "image46.webp"
-        }
-      ]
-    },
-    {
-      "title": "Receiver Install: TX/RX Wiring Logic",
-      "content": [
-        {
-          "text": "The cable that connects to the TX (transmit) pad on the flight controller must be soldered to the RX (receive) pad on the receiver because they are designed to communicate with each other."
-        },
-        {
-          "text": "The TX pad sends data out, and the RX pad receives data."
-        },
-        {
-          "text": "By connecting TX to RX and RX to TX, you ensure that the data flow is correct — the flight controller can send commands to the receiver, and the receiver can correctly interpret them."
-        },
-        {
-          "warning": true,
-          "text": "‼️ If you connect TX to TX or RX to RX, the devices won't be able to properly exchange information."
-        }
-      ]
-    },
-    {
-      "title": "Receiver Install: Components Overview",
-      "content": [
-        {
-          "text": "Components:"
-        },
-        {
-          "ordered_list": ["TX cable", "Heat shrink", "TX", "2 x TX antennas."]
-        },
-        {
-          "image": "image47.webp"
-        }
-      ]
-    },
-    {
-      "title": "Receiver Install: Route First Antenna",
-      "content": [
-        {
-          "text": "Insert the first antenna into the tail"
-        },
-        {
-          "image": "image48.webp"
-        }
-      ]
-    },
-    {
-      "title": "Receiver Install: Route Second Antenna",
-      "content": [
-        {
-          "text": "Insert the second antenna"
-        },
-        {
-          "image": "image49.webp"
-        }
-      ]
-    },
-    {
-      "title": "Receiver Install: Connect Cable to TX",
-      "content": [
-        {
-          "text": "Connect cable to TX"
-        },
-        {
-          "image": "image50.webp"
-        }
-      ]
-    },
-    {
-      "title": "Receiver Install: Attach Antennas and Heat Shrink",
-      "content": [
-        {
-          "text": "Connect antennas to TX and slide heat shrink tubing onto the TX cable"
-        },
-        {
-          "image": "image51.webp"
-        }
-      ]
-    },
-    {
-      "title": "Receiver Install: Seal with Heat Shrink",
-      "content": [
-        {
-          "text": "Move the heat shrink to cover the plate. Make sure the heat shrink covers all the contacts."
-        },
-        {
-          "text": "Heat the heat shrink to seal and protect the contacts"
-        }
-      ]
-    },
-    {
-      "title": "Receiver Install: Connect to FC",
-      "content": [
-        {
-          "text": "Twist the TX cable and connect to the FC."
-        },
-        {
-          "image": "image52.webp"
-        }
-      ]
-    },
-    {
-      "title": "Camera Install: Components Overview",
-      "content": [
-        {
-          "text": "Components:"
-        },
-        {
-          "ordered_list": [
+      "num": 31,
+      "chapter": 310,
+      "section": "Camera",
+      "title": "Camera – Components & Preparation",
+      "blocks": [
+        {
+          "type": "parts",
+          "singleCol": true,
+          "startNum": 1,
+          "intro": "From the kit box get these parts:",
+          "items": [
             "Camera",
-            "Cable from FC Box",
-            "2 x 4mm bolts",
-            "2 x washers"
+            "3-wire cable",
+            "Camera mount (2 halves)"
           ]
         },
         {
-          "image": "image53.webp"
+          "type": "parts",
+          "singleCol": true,
+          "startNum": 4,
+          "intro": "Also get:",
+          "items": [
+            "2x thin screws (4 mm) that you put aside in a blue mat compartment or plastic bag"
+          ]
         }
-      ]
+      ],
+      "photo": "Photo for Camera – Components & Preparation",
+      "file": "DSC_0825_F.jpg"
     },
     {
-      "title": "Camera Install: Insert Mounting Bolts",
-      "content": [
+      "num": 32,
+      "chapter": 320,
+      "section": "Camera",
+      "title": "Camera - Connect 3-wire cable to camera",
+      "blocks": [
         {
-          "text": "Insert the bolts into the second holes, closer to the front of drone."
+          "type": "callout",
+          "kind": "note",
+          "title": "Note",
+          "text": "The 3-wire cable has 2 plug sizes:"
         },
         {
-          "image": "image54.webp"
-        }
-      ]
-    },
-    {
-      "title": "Camera Install: Add Spacers to Bolts",
-      "content": [
-        {
-          "text": "Place the spacers onto the bolts from inside"
-        },
-        {
-          "image": "image55.webp"
-        }
-      ]
-    },
-    {
-      "title": "Camera Install: Mount and Orient Camera",
-      "content": [
-        {
-          "text": "Mount the camera; the cable connector must be on the top side of the camera."
-        },
-        {
-          "image": "image56.webp"
-        }
-      ]
-    },
-    {
-      "title": "Camera Install: Connect to FC",
-      "content": [
-        {
-          "text": "Twist the cable and connect it to the flight controller."
-        },
-        {
-          "image": "image57.webp"
-        }
-      ]
-    },
-    {
-      "title": "Top Plate: Install and Secure",
-      "content": [
-        {
-          "ordered_list": [
-            "Place the plate on top",
-            "Screw in the 8mm bolts to secure it"
+          "type": "actions",
+          "items": [
+            {
+              "text": "Wide plug: Connects to the camera."
+            },
+            {
+              "text": "Narrow plug: Connects to the FC."
+            },
+            {
+              "text": "Hold the wide plug of the 3-wire cable as shown."
+            },
+            {
+              "text": "Align the plug with the 3-pin camera port."
+            }
           ]
         },
         {
-          "image": "image58.webp"
-        }
-      ]
-    },
-    {
-      "title": "Top Plate: Fix Receiver to Plate",
-      "content": [
-        {
-          "text": "Fix the TX by zip-tying it to the top plate."
+          "type": "callout",
+          "kind": "note",
+          "title": "Note",
+          "text": "When the plug is fully installed, part of the plug stays outside the port, as shown."
         },
         {
-          "image": "image59.webp"
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Do not push with too much force. Too much force can break the camera port."
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Push the plug straight into the camera port to the position shown."
+            }
+          ],
+          "startNum": 5
         }
-      ]
+      ],
+      "photo": "Photo for Camera - Connect 3-wire cable to camera",
+      "file": "Camera Cable.jpg"
     },
     {
-      "title": "Top Plate: Antennas, Battery Pad and Cable Tidy",
-      "content": [
+      "num": 33,
+      "chapter": 330,
+      "section": "Camera",
+      "title": "Camera - Install camera",
+      "blocks": [
         {
-          "ordered_list": [
-            "Cut off the excess tail of the zip tie.",
-            "Check all bolts from all sides to make sure they are tightened properly.",
-            "Stick the battery pad onto the top plate.",
-            "Attach the VTX antenna",
-            "Connect second antenna to the right arm by zip-tying",
-            "Fix the second antenna by zip-tying it to the top plate.  From LEFT SIDE",
-            "Fix by y zip-tying motors cables"
+          "type": "actions",
+          "items": [
+            {
+              "text": "Put the 2 camera mount halves on the front spacers."
+            },
+            {
+              "text": "Hold the camera between the camera mount halves."
+            },
+            {
+              "text": "Install the 2 thin screws (4 mm) through the rear holes into the camera."
+            },
+            {
+              "text": "Tighten the screws lightly."
+            },
+            {
+              "text": "Check: The camera stays in position, and tilts by hand with slight friction."
+            }
+          ]
+        }
+      ],
+      "photo": "Photo for Camera - Install camera",
+      "file": "DSC_0867_F.jpg"
+    },
+    {
+      "num": 34,
+      "chapter": 340,
+      "section": "Camera",
+      "title": "Camera - Connect to FC",
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Twist the 3-wire cable."
+            },
+            {
+              "text": "Hold the plug of the 3-wire cable with the small holes up."
+            }
+          ],
+          "startNum": 1
+        },
+        {
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Do not scratch the ESC board on the stack screws. Scratches can damage the board."
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "If necessary, remove the FC from the stack screws for easier access."
+            },
+            {
+              "text": "Align the plug with the FC as shown."
+            }
+          ],
+          "startNum": 3
+        },
+        {
+          "type": "callout",
+          "kind": "note",
+          "title": "Note",
+          "text": "When the plug is fully installed, part of the plug stays outside the port, as shown."
+        },
+        {
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Do not push with too much force. Too much force can break the FC port."
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Push the plug straight into the FC port to the position shown."
+            },
+            {
+              "text": "If you removed the FC, put it back onto the stack screws."
+            }
+          ],
+          "startNum": 5
+        }
+      ],
+      "photo": "",
+      "file": "Camera Cable to FC.jpg"
+    },
+    {
+      "num": 35,
+      "chapter": 350,
+      "section": "VTX",
+      "title": "VTX – Components & Preparation",
+      "blocks": [
+        {
+          "type": "parts",
+          "singleCol": true,
+          "startNum": 1,
+          "intro": "Open the VTX bag and identify the parts:",
+          "items": [
+            "Video transmitter (VTX)",
+            "VTX antenna cable",
+            "4-wire cable"
           ]
         },
         {
-          "image": "image60.webp"
-        }
-      ]
-    },
-    {
-      "title": "Assembly Complete: Mentor Review",
-      "content": [
-        {
-          "text": "You have successfully assembled your drone! Congratulations!"
-        },
-        {
-          "warning": true,
-          "text": "Show your drone to your mentor for a check!"
-        }
-      ]
-    },
-    {
-      "title": "Cleanup: Reset Workspace and Tools",
-      "content": [
-        {
-          "text": "Please help us clean the work place 🙏"
-        },
-        {
-          "text": "Put tools back into the KIT-box or next to it:"
-        },
-        {
-          "ordered_list": [
-            "Silicone mat",
-            "plastic box",
-            "soldering iron Fnirsi HS-02B",
-            "type-c cable",
-            "soldering iron holder",
-            "power supply 100w",
-            "screw driver 2mm",
-            "screw driver 1.5mm",
-            "nut driver 5.5mm",
-            "screw measure tool x2",
-            "tweezers",
-            "side cutters (big)",
-            "flux",
-            "flux feeder",
-            "toothbrush",
-            "solder spool",
-            "solder feeder",
-            "zip-tights x10",
-            "alcohol dispenser",
-            "3rd hand"
+          "type": "parts",
+          "singleCol": true,
+          "startNum": 4,
+          "intro": "Also get these parts:",
+          "items": [
+            "VTX spacer from the kit box",
+            "Antenna mount from the kit box",
+            "4x thin 6 mm screw that you put aside in the blue mat compartment or plastic bag."
           ]
         },
         {
-          "image": "image61.webp"
+          "type": "callout",
+          "kind": "note",
+          "title": "Note",
+          "text": "Some kits do not have a VTX spacer. In those kits, 4 plastic nuts are used as spacers."
         }
-      ]
+      ],
+      "photo": "Photo for VTX – Components & Preparation",
+      "file": "DSC_0754_F.jpg"
+    },
+    {
+      "num": 36,
+      "chapter": 360,
+      "section": "VTX",
+      "title": "VTX - Connect 4-wire cable to VTX",
+      "blocks": [
+        {
+          "type": "callout",
+          "kind": "note",
+          "title": "Note",
+          "text": "The 4-wire cable has 1 wide plug and 1 narrow plug."
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Wide plug: Connects to the VTX."
+            },
+            {
+              "text": "Narrow plug: Connects to the FC."
+            },
+            {
+              "text": "Hold the wide plug of the 4-wire cable with the small holes up."
+            },
+            {
+              "text": "Align the wide plug with the VTX port as shown."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "note",
+          "title": "Note",
+          "text": "When the plug is fully installed, part of the plug stays outside the port, as shown."
+        },
+        {
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Do not push with too much force. Too much force can break the VTX port."
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Push the wide plug straight into the VTX port to the position shown."
+            }
+          ],
+          "startNum": 5
+        }
+      ],
+      "photo": "Photo for VTX - Connect 4-wire cable to VTX",
+      "file": "VTX_Cable.jpg"
+    },
+    {
+      "num": 37,
+      "chapter": 370,
+      "section": "VTX",
+      "title": "VTX - Install VTX",
+      "blocks": [
+        {
+          "type": "callout",
+          "kind": "note",
+          "title": "Note",
+          "text": "",
+          "bullets": [
+            "The VTX goes at the rear of the drone with the 4-wire cable pointed forward.",
+            "Some kits do not have a VTX spacer. In those kits, 4 plastic nuts are used as spacers."
+          ]
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Push 2 thin screws (6 mm) up through the inner rear mounting holes from below the frame"
+            },
+            {
+              "text": "Hold the 2 screws in position with a finger."
+            },
+            {
+              "text": "Put the VTX spacer and the VTX on the 2 screws."
+            },
+            {
+              "text": "Hold the VTX down and turn the screws 2 or 3 turns."
+            },
+            {
+              "text": "Install the other 2 screws."
+            }
+          ],
+          "startNum": 1
+        },
+        {
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Do not tighten the screws with too much force. Too much force can damage the VTX threads."
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Tighten all screws."
+            }
+          ],
+          "startNum": 6
+        }
+      ],
+      "photo": "Photo for VTX - Install VTX",
+      "file": "VTX_Mount.jpg"
+    },
+    {
+      "num": 38,
+      "chapter": 380,
+      "section": "VTX",
+      "title": "VTX - Connect 4-wire cable to FC",
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Twist the 4-wire VTX cable."
+            },
+            {
+              "text": "Hold the plug with the small holes up."
+            }
+          ],
+          "startNum": 1
+        },
+        {
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Do not scratch the ESC board on the stack screws. Scratches can damage the board."
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "If necessary, remove the FC from the stack screws for easier access."
+            },
+            {
+              "text": "Align the plug with the FC port as shown."
+            }
+          ],
+          "startNum": 3
+        },
+        {
+          "type": "callout",
+          "kind": "note",
+          "title": "Note",
+          "text": "When the plug is fully installed, part of the plug stays outside the port, as shown."
+        },
+        {
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Do not push with too much force. Too much force can break the FC port."
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Push the plug straight into the FC port to the position shown."
+            },
+            {
+              "text": "If you removed the FC, put it back onto the stack screws."
+            }
+          ],
+          "startNum": 5
+        }
+      ],
+      "photo": "",
+      "file": "VTX-FC Cable.jpg"
+    },
+    {
+      "num": 39,
+      "chapter": 390,
+      "section": "VTX",
+      "title": "VTX - Install VTX antenna cable",
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Remove the nut and washers from the threaded connector on the VTX antenna cable."
+            },
+            {
+              "text": "Push the threaded connector through the hole from the inside of the antenna mount."
+            },
+            {
+              "text": "Turn the VTX antenna cable so the small plug points up, as shown."
+            },
+            {
+              "text": "Put these parts over the threaded plug in this sequence:",
+              "bullets": [
+                "the toothed washer",
+                "the spring washer",
+                "the nut"
+              ]
+            }
+          ]
+        }
+      ],
+      "photo": "",
+      "file": "Antenna Mount - VTX Cable.jpg"
+    },
+    {
+      "num": 40,
+      "chapter": 400,
+      "section": "VTX",
+      "title": "VTX - Tighten VTX antenna cable nut",
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Use needle-nose pliers with one hand to hold the connector from the inside of the antenna mount as shown."
+            },
+            {
+              "text": "Hold the antenna mount steady with your other hand."
+            },
+            {
+              "text": "Ask a second person to tighten the nut."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Check: Make sure that the small plug on the VTX antenna cable still points up."
+        }
+      ],
+      "photo": "Photo for VTX - Tighten VTX antenna cable nut",
+      "file": "DSC_0968_F.jpg"
+    },
+    {
+      "num": 41,
+      "chapter": 410,
+      "section": "ELRS Receiver",
+      "title": "ELRS Receiver - Components",
+      "blocks": [
+        {
+          "type": "parts",
+          "intro": "From the kit box, open the bag with the label “PILOTIX item type: Receiver” and identify these parts:",
+          "items": [
+            "ELRS Receiver",
+            "4-wire cable",
+            "2x receiver antennas",
+            "2x heat-shrink sleeve"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Discard 1 heat-shrink sleeve."
+        }
+      ],
+      "photo": "Photo for ELRS Receiver - Components",
+      "file": "DSC_0778_F.jpg"
+    },
+    {
+      "num": 42,
+      "chapter": 420,
+      "section": "ELRS Receiver",
+      "title": "ELRS Receiver - Install 2 receiver antennas",
+      "blocks": [
+        {
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Do not bend the antenna cables at a sharp angle. Sharp bends decrease radio range."
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Start with the vertical receiver antenna and the bottom hole on the antenna mount."
+            },
+            {
+              "text": "Push 1 end of a receiver antenna through the first hole on the antenna mount."
+            },
+            {
+              "text": "Bend the opposite arm of the antenna mount away."
+            },
+            {
+              "text": "Carefully bend the receiver antenna and push the other end into the second hole."
+            },
+            {
+              "text": "Release the arm."
+            },
+            {
+              "text": "Do steps 2 thru 5 again for the horizontal receiver antenna."
+            },
+            {
+              "text": "Align the 2 receiver antenna cables with the VTX antenna cable."
+            }
+          ]
+        }
+      ],
+      "photo": "",
+      "file": "DSC_0827_F.jpg"
+    },
+    {
+      "num": 43,
+      "chapter": 430,
+      "section": "ELRS Receiver",
+      "title": "ELRS Receiver - Connect 4-wire cable to receiver",
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Hold the plug on the 4-wire cable with the clip up."
+            },
+            {
+              "text": "Align the plug with the ELRS receiver port as shown."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Do not push with too much force. Too much force can break the ELRS receiver port."
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Push the plug straight into the ELRS receiver port until the clip engages."
+            }
+          ],
+          "startNum": 3
+        }
+      ],
+      "photo": "Photo for ELRS Receiver - Connect 4-wire cable to receiver",
+      "file": "Receiver_Cable.jpg"
+    },
+    {
+      "num": 44,
+      "chapter": 440,
+      "section": "ELRS Receiver",
+      "title": "ELRS Receiver - Connect antennas",
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Align the first receiver antenna plug straight over a port on the ELRS receiver."
+            }
+          ],
+          "startNum": 1
+        },
+        {
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Push straight down. Do not push at an angle or use too much force. Too much force or an angle can damage the port."
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Push the antenna plug straight onto the port until it engages."
+            },
+            {
+              "text": "Do steps 1 and 2 again for the other antenna."
+            },
+            {
+              "text": "Move each antenna cable a small distance from side to side."
+            }
+          ],
+          "startNum": 2
+        },
+        {
+          "type": "callout",
+          "kind": "check",
+          "title": "Check",
+          "text": "Make sure the 2 antenna plugs stay connected and flat on the board."
+        }
+      ],
+      "photo": "",
+      "file": "Receiver-Ante Cables.jpg"
+    },
+    {
+      "num": 45,
+      "chapter": 450,
+      "section": "ELRS Receiver",
+      "title": "ELRS Receiver - Install shrink sleeve",
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Put the heat-shrink sleeve over the ELRS receiver so that it covers the board and all contacts."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Keep your hands away from the hot air and nozzle of the heat gun. Hot air and hot metal can cause burns."
+        },
+        {
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Do not apply too much heat to the ELRS receiver or antenna cables. Too much heat can damage the electronics or insulation."
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Heat the heat-shrink sleeve with a heat gun until it fits tightly around the ELRS receiver."
+            }
+          ],
+          "startNum": 2
+        },
+        {
+          "type": "callout",
+          "kind": "check",
+          "title": "Check",
+          "text": "Make sure the heat-shrink sleeve fits tightly around the ELRS receiver, and covers all contacts and ports."
+        }
+      ],
+      "photo": "Photo for ELRS Receiver - Install shrink sleeve",
+      "file": "DSC_0832_F.jpg"
+    },
+    {
+      "num": 46,
+      "chapter": 460,
+      "section": "ELRS Receiver",
+      "title": "ELRS Receiver - Connect 4-wire cable to FC",
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Twist the 4-wire cable."
+            },
+            {
+              "text": "Hold the plug with the small holes up."
+            }
+          ],
+          "startNum": 1
+        },
+        {
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Do not scratch the ESC board on the stack screws. Scratches can damage the board."
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "If necessary, remove the FC from the stack screws for easier access."
+            },
+            {
+              "text": "Align the plug with the FC port as shown."
+            }
+          ],
+          "startNum": 3
+        },
+        {
+          "type": "callout",
+          "kind": "note",
+          "title": "Note",
+          "text": "When the plug is fully installed, part of the plug stays outside the port, as shown."
+        },
+        {
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Do not push with too much force. Too much force can break the FC port."
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Push the plug straight into the FC port to the position shown."
+            },
+            {
+              "text": "If you removed the FC, put it back on the stack screws."
+            }
+          ],
+          "startNum": 5
+        }
+      ],
+      "photo": "",
+      "file": "ELRS Cable to FC.jpg"
+    },
+    {
+      "num": 47,
+      "chapter": 470,
+      "section": "Antenna Mount",
+      "title": "Antenna mount – VTX antenna cable",
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Align the plug on the VTX antenna cable with the port on the VTX."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Push straight in. Do not push at an angle or use too much force. Too much force or an angle can damage the VTX port."
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Push the plug straight onto the port until you hear a click."
+            },
+            {
+              "text": "Pull the plug lightly."
+            }
+          ],
+          "startNum": 2
+        },
+        {
+          "type": "callout",
+          "kind": "check",
+          "title": "Check",
+          "text": "The plug stays connected and level on the VTX port."
+        }
+      ],
+      "photo": "",
+      "file": "Ant Cable - VTX.jpg"
+    },
+    {
+      "num": 48,
+      "chapter": 480,
+      "section": "Antenna Mount",
+      "title": "Antenna mount – Install antenna mount",
+      "blocks": [
+        {
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Do not bend the antenna cables at a sharp angle. Sharp bends decrease radio range."
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Align the holes in the antenna mount with the 2 spacers at the rear of the frame."
+            },
+            {
+              "text": "Put the cable from the horizontal receiver antenna between the 2 spacers."
+            },
+            {
+              "text": "Push the antenna mount down onto the 2 spacers."
+            }
+          ]
+        }
+      ],
+      "photo": "Photo for Antenna mount – Install",
+      "file": "DSC_0897_F.jpg"
+    },
+    {
+      "num": 49,
+      "chapter": 490,
+      "section": "Miscellaneous",
+      "title": "Antenna mount – Miscellaneous - Install stack screw nuts",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Get 4 plastic nuts that you put aside in a blue mat compartment or plastic bag."
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Push the FC down lightly."
+            },
+            {
+              "text": "Install the 4 plastic nuts on the 4 stack screws."
+            },
+            {
+              "text": "Turn each plastic nut down until approximately 1 mm of the screw extends above the nut."
+            }
+          ]
+        }
+      ],
+      "photo": "Photo for Miscellaneous - Place nuts",
+      "file": "DSC_0896_F.jpg"
+    },
+    {
+      "num": 50,
+      "chapter": 500,
+      "section": "Miscellaneous",
+      "title": "Miscellaneous - Attach wires",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Get 2 thin cable ties."
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Put the ELRS receiver cable in the position shown, with the plugs on top."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "note",
+          "title": "Note",
+          "text": "You will attach the ELRS receiver to the top plate in a later step."
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Attach the thin cables with the 2 thin cable ties as shown."
+            }
+          ],
+          "startNum": 2
+        },
+        {
+          "type": "callout",
+          "kind": "note",
+          "title": "Note",
+          "text": "The yellow circles show an example of where to attach the cables."
+        }
+      ],
+      "photo": "Photo for Miscellaneous - Attach wires",
+      "file": "DSC_0963_F.jpg"
+    },
+    {
+      "num": 51,
+      "chapter": 510,
+      "section": "Miscellaneous",
+      "title": "Miscellaneous - Install VTX antenna",
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Get the VTX antenna from the kit box."
+            }
+          ],
+          "startNum": 1
+        },
+        {
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Make sure the internal antenna cable does not twist. A twisted cable can break."
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Turn the VTX antenna onto the antenna connector until it is tight."
+            },
+            {
+              "text": "Try to turn the antenna lightly by hand."
+            }
+          ],
+          "startNum": 2
+        },
+        {
+          "type": "callout",
+          "kind": "note",
+          "title": "Note",
+          "text": "Make sure the internal antenna cable does not twist."
+        },
+        {
+          "type": "callout",
+          "kind": "check",
+          "title": "Check",
+          "text": "Make sure the antenna mast and antenna connector do not turn."
+        }
+      ],
+      "photo": "Photo for Miscellaneous - Install VTX antenna",
+      "file": "DSC_0925.jpg"
+    },
+    {
+      "num": 52,
+      "chapter": 520,
+      "section": "Miscellaneous",
+      "title": "Miscellaneous - Check & Test",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Motor check:"
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Look inside each motor from the top and bottom."
+            },
+            {
+              "text": "Turn the motor bell by hand."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "check",
+          "title": "Check",
+          "text": "Make sure that there are no loose wire ends, cable-tie pieces, metal particles, or dirt inside. Make sure that each motor turns freely and smoothly and does not rub."
+        },
+        {
+          "type": "text",
+          "text": "Frame check:"
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Hold two motors on one side, 1 motor in each hand, as shown. Carefully push inward and pull outward on the motors."
+            },
+            {
+              "text": "Do steps 1 and 2 again on the opposite side."
+            },
+            {
+              "text": "Show the drone to your instructor for a check. After the instructor check, take the drone to the bench test area."
+            }
+          ],
+          "startNum": 1
+        },
+        {
+          "type": "callout",
+          "kind": "check",
+          "title": "Check",
+          "text": "Make sure the motor arms do not move, loosen, or make a click sound."
+        }
+      ],
+      "photo": "Photo for Miscellaneous - Check & Test",
+      "file": "Frame_Test.jpg"
+    },
+    {
+      "num": 53,
+      "chapter": 530,
+      "section": "Final Assembly",
+      "title": "Final Assembly - Components and preparation",
+      "blocks": [
+        {
+          "type": "parts",
+          "intro": "From the kit box get these parts:",
+          "items": [
+            "Top plate",
+            "Battery pad",
+            "2x Battery strap"
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Also get:"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "8x screws (8 mm) that you put aside in a blue mat compartment or plastic bag.",
+            "1 thin cable tie",
+            "5 thick cable ties"
+          ]
+        }
+      ],
+      "photo": "Photo for Final Assembly - Components and preparation",
+      "file": "DSC_0974_F.jpg"
+    },
+    {
+      "num": 54,
+      "chapter": 540,
+      "section": "Final Assembly",
+      "title": "Final Assembly - Attach motor cables to frame",
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Remove the backing tape from the cable guard."
+            },
+            {
+              "text": "Slide the cable guard to a one-finger gap from the black sleeve at the motor as shown."
+            },
+            {
+              "text": "Align with the center of the arm and push down tightly."
+            },
+            {
+              "text": "Attach one cable tie around the arm and cables near the frame of the drone."
+            },
+            {
+              "text": "Do steps 1 through 5 again for the other 3 motors."
+            }
+          ],
+          "intro": "If the motor has a cable guard (as shown above):"
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Get 8 more thick cable ties."
+            },
+            {
+              "text": "Attach one cable tie around the arm and cables with a one-finger gap from the black sleeve at the motor as shown."
+            },
+            {
+              "text": "Attach one cable tie around the arm and cables at the center of the arm."
+            },
+            {
+              "text": "Attach 1 cable tie around the arm and cables near the frame of the drone."
+            },
+            {
+              "text": "Do steps 1 through 3 again for the other 3 motors."
+            }
+          ],
+          "intro": "If the motor has no cable guard (as shown below):"
+        }
+      ],
+      "photo": "",
+      "file": "Motor Cables Secured.jpg"
+    },
+    {
+      "num": 55,
+      "chapter": 550,
+      "section": "Final Assembly",
+      "title": "Final Assembly - Install top plate",
+      "blocks": [
+        {
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Do not bend the antenna cables at a sharp angle. Sharp bends decrease radio range."
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Put the vertical antenna cable between the spacers."
+            }
+          ],
+          "startNum": 1
+        },
+        {
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Make sure that no cables are between a spacer and the top plate. Pressure on a cable can damage it or cause a short circuit."
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Put the top plate on top of the frame."
+            },
+            {
+              "text": "Install the 8 screws (8 mm) and tighten them."
+            }
+          ],
+          "startNum": 2
+        }
+      ],
+      "photo": "Photo for Final Assembly - Install top plate",
+      "file": "DSC_0928_F.jpg"
+    },
+    {
+      "num": 56,
+      "chapter": 560,
+      "section": "Final Assembly",
+      "title": "Final Assembly - Attach ELRS receiver",
+      "blocks": [
+        {
+          "type": "callout",
+          "kind": "caution",
+          "title": "Caution",
+          "text": "Do not bend the antenna cables at a sharp angle. Sharp bends decrease radio range."
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Hold the ELRS receiver under the top plate with the plugs pointed up."
+            },
+            {
+              "text": "Put a thin cable tie up from below, between the ELRS receiver and the antenna cables"
+            },
+            {
+              "text": "Put the end of the cable tie through the slot in the top plate as shown."
+            },
+            {
+              "text": "Tighten the cable tie so that its head stays below the top surface of the top plate."
+            },
+            {
+              "text": "Cut off the excess end."
+            }
+          ]
+        }
+      ],
+      "photo": "",
+      "file": "ELRS Secured.jpg"
+    },
+    {
+      "num": 57,
+      "chapter": 570,
+      "section": "Final Assembly",
+      "title": "Final Assembly - Attach battery cable",
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Hold the 2-wire battery cable under the top plate."
+            },
+            {
+              "text": "Put a thick cable tie up from below under the battery cable."
+            },
+            {
+              "text": "Put the end of the cable tie through the slot in the top plate as shown."
+            },
+            {
+              "text": "Tighten the cable tie so that the head stays below the top surface of the top plate."
+            },
+            {
+              "text": "Cut off the excess end."
+            }
+          ]
+        }
+      ],
+      "photo": "Photo for Final Assembly - Attach battery cable",
+      "file": "DSC_0945_F.jpg"
+    },
+    {
+      "num": 58,
+      "chapter": 580,
+      "section": "Final Assembly",
+      "title": "Final Assembly - Install battery pad",
+      "blocks": [
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Remove all cut-outs from the battery pad."
+            },
+            {
+              "text": "Remove the backing tape."
+            },
+            {
+              "text": "Align the battery pad with the top plate as shown."
+            },
+            {
+              "text": "Push down with force on all areas of the battery pad."
+            }
+          ]
+        }
+      ],
+      "photo": "",
+      "file": "Batt Pad.jpg"
+    },
+    {
+      "num": 59,
+      "chapter": 590,
+      "section": "Final Assembly",
+      "title": "Final Assembly - Ready!",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Congratulations, you have completed the drone assembly."
+        },
+        {
+          "type": "actions",
+          "items": [
+            {
+              "text": "Show the drone to an instructor for a final check."
+            },
+            {
+              "text": "After the final check, bring the drone and the 2 battery straps to the bench test area for final acceptance."
+            }
+          ]
+        }
+      ],
+      "photo": "",
+      "file": "Drone Total.jpg"
     }
   ]
 }

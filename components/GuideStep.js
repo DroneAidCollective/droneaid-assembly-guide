@@ -4,74 +4,89 @@ import { useEffect, useRef } from "react";
 import useMainStore from "@/store/useMainStore";
 import guideData from "@/guide-data.json";
 import StepContent from "./StepContent";
-import { motion, AnimatePresence } from "motion/react";
+import ImageContent from "./Content/ImageContent";
 
 const GuideStep = () => {
-  const { currentStep } = useMainStore();
+  const { currentStep, nextStep, previousStep } = useMainStore();
   const { steps } = guideData;
   const step = steps[currentStep];
-  const prevStepRef = useRef(currentStep);
+  const containerRef = useRef(null);
+  const touchStartRef = useRef({ x: 0, y: 0 });
 
   useEffect(() => {
-    // small delay to ensure we scroll to the top after animation is complete
-    const timeout = setTimeout(() => {
-      window.scrollTo(0, 0);
-    }, 100);
-
-    return () => clearTimeout(timeout);
-  }, [currentStep]);
-
-  useEffect(() => {
-    prevStepRef.current = currentStep;
+    if (containerRef.current) {
+      containerRef.current.scrollTop = 0;
+    }
+    window.scrollTo(0, 0);
   }, [currentStep]);
 
   if (!step) return null;
 
-  const direction = currentStep > prevStepRef.current ? 1 : -1;
-
-  const variants = {
-    enter: (direction) => ({
-      x: direction > 0 ? 20 : -20,
-      opacity: 0,
-    }),
-    center: {
-      x: 0,
-      opacity: 1,
-    },
-    exit: (direction) => ({
-      x: direction > 0 ? -20 : 20,
-      opacity: 0,
-    }),
+  const handleTouchStart = (e) => {
+    const touch = e.changedTouches[0];
+    if (!touch) return;
+    touchStartRef.current = { x: touch.screenX, y: touch.screenY };
   };
 
+  const handleTouchEnd = (e) => {
+    const touch = e.changedTouches[0];
+    if (!touch) return;
+    const dx = touch.screenX - touchStartRef.current.x;
+    const dy = touch.screenY - touchStartRef.current.y;
+    if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+      if (dx < 0 && currentStep < steps.length - 1) {
+        nextStep();
+      } else if (dx > 0 && currentStep > 0) {
+        previousStep();
+      }
+    }
+  };
+
+  const fileName = step.file || `image_step_${step.num}.jpg`;
+  const hasTopPhotos = Boolean(step.topPhotos && step.topPhotos.length > 0);
+
   return (
-    <div className="flex flex-col gap-4">
-      <AnimatePresence mode="wait" custom={direction}>
-        <motion.div
-          key={currentStep}
-          custom={direction}
-          variants={variants}
-          initial="enter"
-          animate="center"
-          exit="exit"
-          transition={{
-            x: { type: "spring", stiffness: 300, damping: 30, duration: 0.1 },
-            opacity: { duration: 0.1 },
-          }}
-          className="flex flex-col gap-2"
-        >
-          <h2 className="text-xl font-bold flex items-center gap-2">
-            <span className="flex-shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-sm font-semibold bg-gray-200 text-black font-primary">
-              {currentStep + 1}
-            </span>
-            {step.title}
-          </h2>
-          <div className="mt-4">
-            <StepContent content={step.content} />
+    <main
+      className="step-container"
+      ref={containerRef}
+      onTouchStart={handleTouchStart}
+      onTouchEnd={handleTouchEnd}
+    >
+      <div className="step-header">
+        <span className="step-badge">{step.num}</span>
+        <h1 className="step-title">{step.title}</h1>
+      </div>
+
+      {hasTopPhotos && (
+        <>
+          <div className="photo-card">
+            {step.topPhotos.map((photo, idx) => (
+              <ImageContent
+                key={`${step.num}-top-${photo.file}-${idx}`}
+                file={photo.file}
+                desc={photo.desc}
+                stepNum={step.num}
+                photoSize={photo.photoSize}
+              />
+            ))}
           </div>
-        </motion.div>
-      </AnimatePresence>
-    </div>
+          <div className="banner-divider" />
+        </>
+      )}
+
+      <StepContent blocks={step.blocks} />
+
+      <div className="photo-card">
+        <ImageContent
+          key={`${step.num}-${fileName}`}
+          file={fileName}
+          desc={step.photo || step.title}
+          stepNum={step.num}
+          photoSize={step.photoSize}
+        />
+      </div>
+    </main>
   );
 };
+
 export default GuideStep;
